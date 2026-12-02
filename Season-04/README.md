@@ -15,4 +15,4 @@ Independent notes, organized around the publicly listed episode titles of the [N
 
 The PDFs include an episode-specific study cover, diagrams or examples, key takeaways, and source references. Some foundational explanations recur in the coding episodes for context. The implementation is a basic Node.js CLI, not a complete React frontend or production RAG service.
 
-[Interactive learning lab](https://anant23452.github.io/Namaste-AI-PDF/#season-4) · [Combined handbook (reference)](../Namaste_AI_PDF.pdf) · [Repository home](../README.md)
+[Interactive learning lab](https://anant23452.github.io/Namaste-AI-PDF/#season-4) · [Repository home](../README.md)

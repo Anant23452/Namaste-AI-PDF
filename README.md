@@ -23,21 +23,9 @@ Follow the publicly listed [Season 4 curriculum](https://namastedev.com/learn/na
 
 ## Additional resources
 
-- **[Combined 33-page reference handbook](Namaste_AI_PDF.pdf)** — diagrams, comparisons, implementation walkthrough and interview revision.
 - **[Read the Markdown notes](notes.md)** — searchable text version.
 - **[Launch the live interactive RAG lab](https://anant23452.github.io/Namaste-AI-PDF/)** — explore animated RAG pipelines, chunking and vector search directly in your browser.
 - **[Original RAG codebase](https://github.com/Anant23452/Rag-pipeline)** — the Node.js implementation reviewed for the notes.
-
-## Combined handbook contents
-
-| Part | Topics | PDF pages |
-| --- | --- | --- |
-| Foundations | AI knowledge, grounding, RAG vs fine-tuning and long context, architecture | 3–7 |
-| Indexing | Document processing, extraction, OCR, chunking, chunk size, embeddings and metadata | 8–14 |
-| Vector search | Semantic search, dedicated and vector-capable databases, ANN, HNSW, partitioning, hashing, Qdrant | 15–19 |
-| Querying | Query processing, similarity, top-k, thresholds, filtering, context and grounding prompts | 20–26 |
-| Implementation | Gemini generation, evaluation, actual project code and debugging | 27–31 |
-| Revision | Interview questions and technical references | 32–33 |
 
 ## Learn the architecture
 
@@ -80,7 +68,6 @@ Namaste-AI-PDF/
 ├── Season-04/
 │   ├── README.md
 │   └── episode-01…08-*.pdf
-├── Namaste_AI_PDF.pdf
 ├── notes.md
 └── index.html
 ```
