@@ -8,7 +8,7 @@ This handbook follows the development of a basic Retrieval-Augmented Generation 
 
 - **[Download the 33-page PDF handbook](Namaste_AI_PDF.pdf)** — diagrams, comparisons, implementation walkthrough and interview revision.
 - **[Read the Markdown notes](notes.md)** — searchable text version.
-- **[Interactive RAG lab](index.html)** — download or clone this repository, then open `index.html` in a browser. The lab is also ready for GitHub Pages.
+- **[Launch the live interactive RAG lab](https://anant23452.github.io/Namaste-AI-PDF/)** — explore animated RAG pipelines, chunking and vector search directly in your browser.
 - **[Original RAG codebase](https://github.com/Anant23452/Rag-pipeline)** — the Node.js implementation reviewed for the notes.
 
 ## Contents
@@ -41,7 +41,7 @@ flowchart LR
 
 ## Interactive lab
 
-Open `index.html` locally (no installation or network required). It includes:
+[Open the live learning lab on GitHub Pages](https://anant23452.github.io/Namaste-AI-PDF/) or open `index.html` locally (no installation required). It includes:
 
 - Animated indexing and query pipelines with input/output contracts.
 - A sliding-window chunking simulator with adjustable size and overlap.
