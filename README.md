@@ -4,14 +4,31 @@
 
 This handbook follows the development of a basic Retrieval-Augmented Generation pipeline in Node.js, using Gemini for embeddings and answer generation and Qdrant for vector retrieval. The study notes explain both the implemented system and concepts worth learning next.
 
-## Start here
+## Namaste AI Season 4 — Episode-wise PDF notes
 
-- **[Download the 33-page PDF handbook](Namaste_AI_PDF.pdf)** — diagrams, comparisons, implementation walkthrough and interview revision.
+Follow the publicly listed [Season 4 curriculum](https://namastedev.com/learn/namaste-ai) in order. Open the [Season 4 folder](Season-04/README.md) or select an episode below. These are independent study notes, not official course transcripts; the private lecture content was not used.
+
+| Episode | Topic | PDF |
+| --- | --- | --- |
+| 01 · Introduction to RAG | Grounding, knowledge limitations, RAG vs fine-tuning and long context | [Read PDF · 5 pp.](Season-04/episode-01-introduction-to-rag.pdf) |
+| 02 · The RAG Architecture | Indexing vs query-time architecture and semantic search | [Read PDF · 4 pp.](Season-04/episode-02-rag-architecture.pdf) |
+| 03 · Indexing Phase and Chunking Strategies | Document processing, chunk boundaries, chunk size and overlap | [Read PDF · 7 pp.](Season-04/episode-03-indexing-and-chunking.pdf) |
+| 04 · Embedding Generation and Vector Databases | Embedding spaces, dimensions, vector databases and ANN indexes | [Read PDF · 8 pp.](Season-04/episode-04-embeddings-and-vector-databases.pdf) |
+| 05 · Qdrant Vector Search Engine | Collections, points, payloads, similarity and Qdrant examples | [Read PDF · 4 pp.](Season-04/episode-05-qdrant-vector-search-engine.pdf) |
+| 06 · Querying Pipeline | Top-k, filters, context construction, grounded generation and evaluation | [Read PDF · 10 pp.](Season-04/episode-06-querying-pipeline.pdf) |
+| 07 · Coding Basic RAG Pipeline - Phase 1 | Node.js document ingestion, embeddings and Qdrant indexing | [Read PDF · 6 pp.](Season-04/episode-07-coding-basic-rag-phase-1.pdf) |
+| 08 · Coding Basic RAG Pipeline - Phase 2 | Node.js query embedding, retrieval, context and Gemini response | [Read PDF · 6 pp.](Season-04/episode-08-coding-basic-rag-phase-2.pdf) |
+
+**[Open the episode library on GitHub Pages](https://anant23452.github.io/Namaste-AI-PDF/#season-4)**
+
+## Additional resources
+
+- **[Combined 33-page reference handbook](Namaste_AI_PDF.pdf)** — diagrams, comparisons, implementation walkthrough and interview revision.
 - **[Read the Markdown notes](notes.md)** — searchable text version.
 - **[Launch the live interactive RAG lab](https://anant23452.github.io/Namaste-AI-PDF/)** — explore animated RAG pipelines, chunking and vector search directly in your browser.
 - **[Original RAG codebase](https://github.com/Anant23452/Rag-pipeline)** — the Node.js implementation reviewed for the notes.
 
-## Contents
+## Combined handbook contents
 
 | Part | Topics | PDF pages |
 | --- | --- | --- |
@@ -60,6 +77,9 @@ The source code reviewed on December 2, 2026 contains the CLI `src/basic-rag` pi
 ```text
 Namaste-AI-PDF/
 ├── README.md
+├── Season-04/
+│   ├── README.md
+│   └── episode-01…08-*.pdf
 ├── Namaste_AI_PDF.pdf
 ├── notes.md
 └── index.html
